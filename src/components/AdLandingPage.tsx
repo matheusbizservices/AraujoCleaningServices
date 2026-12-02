@@ -115,7 +115,7 @@ export default function AdLandingPage() {
 
             {/* Direct contact line backup */}
             <div className="text-center bg-slate-100 p-4 rounded-2xl text-xs text-slate-600">
-              Need immediate support? Call us directly: <strong className="text-slate-900">(978) 555-0143</strong>
+              Need immediate support? Call us directly: <strong className="text-slate-900">(678) 886-4023</strong>
             </div>
           </div>
 
